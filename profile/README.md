@@ -14,7 +14,7 @@
   <br />
 
   **🚀 Giới thiệu**
-  **ATKD Inc.** (*Làm một mình nhưng kết quả như một công ty.*) là studio độc lập và hệ sinh thái số do **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** sáng lập tại Tokyo, Nhật Bản — vận hành 3 danh tính với 8 persona.
+  **ATKD Inc.** (*Làm một mình nhưng kết quả như một công ty.*) là studio độc lập và hệ sinh thái số do **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** sáng lập tại Tokyo, Nhật Bản — vận hành 3 danh tính với 8 persona.
 
   **🛠️ Hệ thống 3 danh tính · 8 persona**
   - [**Tuấn Nguyễn**](https://tuannguyen.ceo) — 3 persona: `Official` (Khởi nghiệp, Tech × Media, AI workshop), `Vlogs` (Du lịch & đời thường cinematic), `Covers` (Chill & live session)
@@ -22,7 +22,7 @@
   - [**ATKD**](https://atkd.world) — 4 persona: `Coding` (Web/mobile, AI agents & automation), `Design` (UI kits, brand & design system), `Gaming` (Game indie & gameplay), `Mixing` (EDM, ambient & sound design)
 
   **🌐 Hệ sinh thái**
-  - 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — Sáng lập, kỹ thuật & devlog
+  - 👤 **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** — Sáng lập, kỹ thuật & devlog
   - 🎨 **Figma ([@atkdinc](https://www.figma.com/@atkdinc))** — Tài nguyên UI kits & design system công khai
 </details>
 
@@ -31,15 +31,15 @@
   <br />
 
   **🚀 概要**
-  **ATKD Inc.**（*ひとりで、会社ひとつ分。*）は、**Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** が東京を拠点に展開する独立スタジオおよびデジタルエコシステムです（3つのアイデンティティ・全8ペルソナ）。
+  **ATKD Inc.**（*ひとりで、会社ひとつ分。*）は、**Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** が東京を拠点に展開する独立スタジオおよびデジタルエコシステムです（3つのアイデンティティ・全8ペルソナ）。
 
   **🛠️ 3つのアイデンティティ・8つのペルソナ**
-  - [**Tuan Nguyen**](https://tuannguyen.ceo) — 3ペルソナ：`Official`（起業・テック×メディア・AIワークショップ）、`Vlogs`（旅・日常シネマティック）、`Covers`（チル・ライブセッション）
+  - [**Tuấn Nguyễn**](https://tuannguyen.ceo) — 3ペルソナ：`Official`（起業・テック×メディア・AIワークショップ）、`Vlogs`（旅・日常シネマティック）、`Covers`（チル・ライブセッション）
   - [**Thần Long**](https://thanlong.vn) — 1ペルソナ：`Stories`（仙侠・世界観・Web小説IP）
   - [**ATKD**](https://atkd.world) — 4ペルソナ：`Coding`（Web/モバイル・AIエージェント・自動化）、`Design`（ブランド・UIキット・デザインシステム）、`Gaming`（インディーゲーム・実況）、`Mixing`（EDM・アンビエント・サウンドデザイン）
 
   **🌐 エコシステム**
-  - 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — ファウンダー・開発・開発ログ
+  - 👤 **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** — ファウンダー・開発・開発ログ
   - 🎨 **Figma ([@atkdinc](https://www.figma.com/@atkdinc))** — 公開UIキット＆デザインリソース
 </details>
 
@@ -47,7 +47,7 @@
 
 ### 🚀 About
 
-**ATKD Inc.** is the independent studio and digital ecosystem founded by **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** in Tokyo, Japan — structured around **3 identities and 8 personas**.
+**ATKD Inc.** is the independent studio and digital ecosystem founded by **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** in Tokyo, Japan — structured around **3 identities and 8 personas**.
 
 ---
 
@@ -63,7 +63,7 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="3"><a href="https://tuannguyen.ceo"><b>Tuan Nguyen</b></a></td>
+      <td rowspan="3"><a href="https://tuannguyen.ceo"><b>Tuấn Nguyễn</b></a></td>
       <td>💼 <b>Official</b></td>
       <td>Tech × Media, startups, personal finance &amp; AI workshops</td>
     </tr>
@@ -104,7 +104,7 @@
 
 ### 🌐 Ecosystem
 
-- 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — Founder, engineering & devlogs
+- 👤 **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** — Founder, engineering & devlogs
 - 🎨 **Figma ([@atkdinc](https://www.figma.com/@atkdinc))** — Public UI kits & design resources
 
 ---
