@@ -25,9 +25,9 @@
   - 🎧 **Media & Sound** — Sound design, video & storytelling
 
   **🌐 Hệ sinh thái**
+  - 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — Sáng lập, kỹ thuật & devlog
   - 🌐 **[atkd1890.me](https://atkd1890.me)** — Hub trung tâm của các persona & dự án ATKD
   - 🎨 **[Figma @atkd1890me](https://www.figma.com/@atkd1890me)** — Tài nguyên UI kits & design system công khai
-  - 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — Sáng lập, kỹ thuật & devlog
 </details>
 
 <details>
@@ -44,9 +44,9 @@
   - 🎧 **Media & Sound** — サウンドデザイン、映像＆ストーリーテリング
 
   **🌐 エコシステム**
+  - 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — ファウンダー・開発・開発ログ
   - 🌐 **[atkd1890.me](https://atkd1890.me)** — ATKDの全ペルソナ・プロジェクトのハブ
   - 🎨 **[Figma @atkd1890me](https://www.figma.com/@atkd1890me)** — 公開UIキット＆デザインリソース
-  - 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — ファウンダー・開発・開発ログ
 </details>
 
 ---
@@ -70,9 +70,9 @@
 
 ### 🌐 Ecosystem
 
+- 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — Founder, engineering & devlogs
 - 🌐 **[atkd1890.me](https://atkd1890.me)** — Central hub for all ATKD personas & projects
 - 🎨 **[Figma @atkd1890me](https://www.figma.com/@atkd1890me)** — Public UI kits & design resources
-- 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — Founder, engineering & devlogs
 
 ---
 
