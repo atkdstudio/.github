@@ -8,12 +8,16 @@
 </p>
 
 <p align="center">
+  <em>Solo by headcount. A company by output.</em>
+</p>
+
+<p align="center">
   <a href="https://atkd1890.me"><img alt="atkd1890.me" src="https://img.shields.io/badge/web-atkd1890.me-4f4e5a?style=flat-square&labelColor=2a282d&logoColor=white" /></a>
   <a href="https://www.figma.com/@atkd1890me"><img alt="Figma @atkd1890me" src="https://img.shields.io/badge/Figma-%40atkd1890me-4f4e5a?style=flat-square&labelColor=2a282d&logo=figma&logoColor=white" /></a>
   <a href="mailto:hi@atkd1890.me"><img alt="Email hi@atkd1890.me" src="https://img.shields.io/badge/email-hi%40atkd1890.me-4f4e5a?style=flat-square&labelColor=2a282d&logo=maildotru&logoColor=white" /></a>
 </p>
 
-**ATKD Inc.** (*Solo by headcount. A company by output.*) is the independent studio and digital ecosystem founded by **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** in Tokyo, Japan.
+**ATKD Inc.** is the independent studio and digital ecosystem founded by **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** in Tokyo, Japan.
 
 ### What We Build
 
