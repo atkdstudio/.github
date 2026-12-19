@@ -23,7 +23,7 @@
 
   **🌐 Hệ sinh thái**
   - 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — Sáng lập, kỹ thuật & devlog
-  - 🎨 **[Figma @atkdinc](https://www.figma.com/@atkdinc)** — Tài nguyên UI kits & design system công khai
+  - 🎨 **Figma ([@atkdinc](https://www.figma.com/@atkdinc))** — Tài nguyên UI kits & design system công khai
 </details>
 
 <details>
@@ -40,7 +40,7 @@
 
   **🌐 エコシステム**
   - 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — ファウンダー・開発・開発ログ
-  - 🎨 **[Figma @atkdinc](https://www.figma.com/@atkdinc)** — 公開UIキット＆デザインリソース
+  - 🎨 **Figma ([@atkdinc](https://www.figma.com/@atkdinc))** — 公開UIキット＆デザインリソース
 </details>
 
 ---
@@ -105,7 +105,7 @@
 ### 🌐 Ecosystem
 
 - 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — Founder, engineering & devlogs
-- 🎨 **[Figma @atkdinc](https://www.figma.com/@atkdinc)** — Public UI kits & design resources
+- 🎨 **Figma ([@atkdinc](https://www.figma.com/@atkdinc))** — Public UI kits & design resources
 
 ---
 
