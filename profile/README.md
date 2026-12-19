@@ -77,7 +77,6 @@
 
 <p align="center">
   <a href="https://www.figma.com/@atkdinc"><img alt="Figma @atkdinc" src="https://img.shields.io/badge/Figma-%40atkdinc-4f4e5a?style=flat-square&labelColor=2a282d&logo=figma&logoColor=white" /></a>
-  <a href="mailto:hi@atkd1890.me"><img alt="Email hi@atkd1890.me" src="https://img.shields.io/badge/email-hi%40atkd1890.me-4f4e5a?style=flat-square&labelColor=2a282d&logo=maildotru&logoColor=white" /></a>
 </p>
 
 ---
