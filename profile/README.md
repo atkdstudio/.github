@@ -11,12 +11,6 @@
   <em>Solo by headcount. A company by output.</em>
 </p>
 
-<p align="center">
-  <a href="https://atkd1890.me"><img alt="atkd1890.me" src="https://img.shields.io/badge/web-atkd1890.me-4f4e5a?style=flat-square&labelColor=2a282d&logoColor=white" /></a>
-  <a href="https://www.figma.com/@atkd1890me"><img alt="Figma @atkd1890me" src="https://img.shields.io/badge/Figma-%40atkd1890me-4f4e5a?style=flat-square&labelColor=2a282d&logo=figma&logoColor=white" /></a>
-  <a href="mailto:hi@atkd1890.me"><img alt="Email hi@atkd1890.me" src="https://img.shields.io/badge/email-hi%40atkd1890.me-4f4e5a?style=flat-square&labelColor=2a282d&logo=maildotru&logoColor=white" /></a>
-</p>
-
 <details>
   <summary>🇻🇳 <b>Tiếng Việt</b> (bấm để xem)</summary>
   <br />
@@ -79,6 +73,16 @@
 - 🌐 **[atkd1890.me](https://atkd1890.me)** — Central hub for all ATKD personas & projects
 - 🎨 **[Figma @atkd1890me](https://www.figma.com/@atkd1890me)** — Public UI kits & design resources
 - 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — Founder, engineering & devlogs
+
+---
+
+### 📫 Contact
+
+<p align="center">
+  <a href="https://atkd1890.me"><img alt="atkd1890.me" src="https://img.shields.io/badge/web-atkd1890.me-4f4e5a?style=flat-square&labelColor=2a282d&logoColor=white" /></a>
+  <a href="https://www.figma.com/@atkd1890me"><img alt="Figma @atkd1890me" src="https://img.shields.io/badge/Figma-%40atkd1890me-4f4e5a?style=flat-square&labelColor=2a282d&logo=figma&logoColor=white" /></a>
+  <a href="mailto:hi@atkd1890.me"><img alt="Email hi@atkd1890.me" src="https://img.shields.io/badge/email-hi%40atkd1890.me-4f4e5a?style=flat-square&labelColor=2a282d&logo=maildotru&logoColor=white" /></a>
+</p>
 
 ---
 
