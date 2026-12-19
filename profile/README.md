@@ -8,14 +8,27 @@
 </p>
 
 <p align="center">
-  <a href="https://atkd1890.me"><img alt="atkd1890.me" src="https://img.shields.io/badge/web-atkd1890.me-4f4e5a?labelColor=2a282d&logoColor=white"></a>
-  <a href="https://www.figma.com/@atkd1890me"><img alt="Figma @atkd1890me" src="https://img.shields.io/badge/Figma-%40atkd1890me-4f4e5a?labelColor=2a282d&logoColor=white&logo=figma"></a>
-  <a href="mailto:hi@atkd1890.me"><img alt="Email hi@atkd1890.me" src="https://img.shields.io/badge/email-hi%40atkd1890.me-4f4e5a?labelColor=2a282d&logoColor=white&logo=maildotru"></a>
+  <a href="https://atkd1890.me"><img alt="atkd1890.me" src="https://img.shields.io/badge/web-atkd1890.me-4f4e5a?style=flat-square&labelColor=2a282d&logoColor=white" /></a>
+  <a href="https://www.figma.com/@atkd1890me"><img alt="Figma @atkd1890me" src="https://img.shields.io/badge/Figma-%40atkd1890me-4f4e5a?style=flat-square&labelColor=2a282d&logo=figma&logoColor=white" /></a>
+  <a href="mailto:hi@atkd1890.me"><img alt="Email hi@atkd1890.me" src="https://img.shields.io/badge/email-hi%40atkd1890.me-4f4e5a?style=flat-square&labelColor=2a282d&logo=maildotru&logoColor=white" /></a>
 </p>
 
-**ATKD Inc.** (*Solo by headcount. A company by output.*) is the independent studio and digital ecosystem founded by [@atkd1890](https://github.com/atkd1890) in Tokyo, Japan.
+**ATKD Inc.** (*Solo by headcount. A company by output.*) is the independent studio and digital ecosystem founded by **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** in Tokyo, Japan.
 
-We build web & mobile applications, AI automation workflows, design systems, and multimedia projects across the [atkd1890.me](https://atkd1890.me) hub and publish design kits on [Figma @atkd1890me](https://www.figma.com/@atkd1890me).
+### What We Build
+
+| Pillar | Focus |
+| :--- | :--- |
+| 💻 **Coding** | Web & mobile apps, AI agents, automation workflows & open-source tools |
+| 🎨 **Design** | Brand identity, UI kits & design systems |
+| 🎮 **Gaming** | Indie games & interactive experiments |
+| 🎧 **Media & Sound** | Sound design, video & creative storytelling |
+
+### Ecosystem
+
+- 🌐 **[atkd1890.me](https://atkd1890.me)** — Central hub for all ATKD personas & projects
+- 🎨 **[Figma @atkd1890me](https://www.figma.com/@atkd1890me)** — Public UI kits & design resources
+- 👤 **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** — Founder, engineering & devlogs
 
 Inquiries: [hi@atkd1890.me](mailto:hi@atkd1890.me).
 
@@ -23,20 +36,28 @@ Inquiries: [hi@atkd1890.me](mailto:hi@atkd1890.me).
   <summary>🇻🇳 <b>Tiếng Việt</b> (bấm để xem)</summary>
   <br />
 
-  **ATKD Inc.** (*Làm một mình nhưng kết quả như một công ty.*) là studio độc lập và hệ sinh thái số do [@atkd1890](https://github.com/atkd1890) sáng lập tại Tokyo, Nhật Bản.
+  **ATKD Inc.** (*Làm một mình nhưng kết quả như một công ty.*) là studio độc lập và hệ sinh thái số do **Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** sáng lập tại Tokyo, Nhật Bản.
 
-  Chúng tôi xây dựng ứng dụng web & mobile, hệ thống tự động hóa AI, design system và các dự án nội dung số xoay quanh hub [atkd1890.me](https://atkd1890.me), đồng thời chia sẻ design kit trên [Figma @atkd1890me](https://www.figma.com/@atkd1890me).
+  **4 trụ cột sáng tạo**
+  - 💻 **Coding** — Ứng dụng web & mobile, AI agents, hệ thống tự động hóa & công cụ mã nguồn mở
+  - 🎨 **Design** — Bộ nhận diện thương hiệu, UI kits & design systems
+  - 🎮 **Gaming** — Game indie & các thử nghiệm tương tác
+  - 🎧 **Media & Sound** — Sound design, video & storytelling
 
-  Liên hệ: [hi@atkd1890.me](mailto:hi@atkd1890.me).
+  Khám phá toàn bộ hệ sinh thái tại [atkd1890.me](https://atkd1890.me), tài nguyên thiết kế tại [Figma @atkd1890me](https://www.figma.com/@atkd1890me), hoặc liên hệ qua [hi@atkd1890.me](mailto:hi@atkd1890.me).
 </details>
 
 <details>
   <summary>🇯🇵 <b>日本語</b>（クリックして表示）</summary>
   <br />
 
-  **ATKD Inc.**（*ひとりで、会社ひとつ分。*）は、[@atkd1890](https://github.com/atkd1890) が東京を拠点に展開する独立スタジオおよびデジタルエコシステムです。
+  **ATKD Inc.**（*ひとりで、会社ひとつ分。*）は、**Tuan Nguyen ([@atkd1890](https://github.com/atkd1890))** が東京を拠点に展開する独立スタジオおよびデジタルエコシステムです。
 
-  [atkd1890.me](https://atkd1890.me) をハブに、Web・モバイルアプリ、AI自動化ワークフロー、デザインシステム、メディア制作を手がけ、デザインキットを [Figma @atkd1890me](https://www.figma.com/@atkd1890me) で公開しています。
+  **4つの柱**
+  - 💻 **Coding** — Web・モバイルアプリ、AIエージェント、自動化ワークフロー＆OSSツール
+  - 🎨 **Design** — ブランドアイデンティティ、UIキット＆デザインシステム
+  - 🎮 **Gaming** — インディーゲーム＆インタラクティブな実験作
+  - 🎧 **Media & Sound** — サウンドデザイン、映像＆ストーリーテリング
 
-  お問い合わせ: [hi@atkd1890.me](mailto:hi@atkd1890.me)
+  ハブサイトは [atkd1890.me](https://atkd1890.me)、デザインリソースは [Figma @atkd1890me](https://www.figma.com/@atkd1890me)、お問い合わせは [hi@atkd1890.me](mailto:hi@atkd1890.me) まで。
 </details>
