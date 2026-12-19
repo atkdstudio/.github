@@ -53,16 +53,52 @@
 
 ### 🛠️ What We Build
 
-| Identity | Persona | Focus |
-| :--- | :--- | :--- |
-| [**Tuan Nguyen**](https://tuannguyen.ceo) | 💼 **Official** | Tech × Media, startups, personal finance & AI workshops |
-| | 🎬 **Vlogs** | Travel, everyday life & cinematic storytelling |
-| | 🎤 **Covers** | Chill, lo-fi music covers & live sessions |
-| [**Thần Long**](https://thanlong.vn) | 🐉 **Stories** | Worldbuilding, xianxia web novels & fantasy IP |
-| [**ATKD**](https://atkd.world) | 💻 **Coding** | Web & mobile apps, AI agents, automation & open-source tools |
-| | 🎨 **Design** | Brand identity, UI kits & design systems |
-| | 🎮 **Gaming** | Indie games, gameplay & interactive experiments |
-| | 🎧 **Mixing** | EDM, ambient, remixes & sound design |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Identity</th>
+      <th align="left">Persona</th>
+      <th align="left">Focus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="3"><a href="https://tuannguyen.ceo"><b>Tuan Nguyen</b></a></td>
+      <td>💼 <b>Official</b></td>
+      <td>Tech × Media, startups, personal finance &amp; AI workshops</td>
+    </tr>
+    <tr>
+      <td>🎬 <b>Vlogs</b></td>
+      <td>Travel, everyday life &amp; cinematic storytelling</td>
+    </tr>
+    <tr>
+      <td>🎤 <b>Covers</b></td>
+      <td>Chill, lo-fi music covers &amp; live sessions</td>
+    </tr>
+    <tr>
+      <td><a href="https://thanlong.vn"><b>Thần Long</b></a></td>
+      <td>🐉 <b>Stories</b></td>
+      <td>Worldbuilding, xianxia web novels &amp; fantasy IP</td>
+    </tr>
+    <tr>
+      <td rowspan="4"><a href="https://atkd.world"><b>ATKD</b></a></td>
+      <td>💻 <b>Coding</b></td>
+      <td>Web &amp; mobile apps, AI agents, automation &amp; open-source tools</td>
+    </tr>
+    <tr>
+      <td>🎨 <b>Design</b></td>
+      <td>Brand identity, UI kits &amp; design systems</td>
+    </tr>
+    <tr>
+      <td>🎮 <b>Gaming</b></td>
+      <td>Indie games, gameplay &amp; interactive experiments</td>
+    </tr>
+    <tr>
+      <td>🎧 <b>Mixing</b></td>
+      <td>EDM, ambient, remixes &amp; sound design</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
