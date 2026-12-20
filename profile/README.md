@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atkd1890me/.github/main/brand/atkd-lockup-dark.png">
-    <img alt="ATKD Inc." src="https://raw.githubusercontent.com/atkd1890me/.github/main/brand/atkd-lockup-light.png" width="280">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atkdstudio/.github/main/brand/atkd-lockup-dark.png">
+    <img alt="ATKD Studio" src="https://raw.githubusercontent.com/atkdstudio/.github/main/brand/atkd-lockup-light.png" width="280">
   </picture>
 </p>
 
@@ -14,7 +14,7 @@
   <br />
 
   **🚀 Giới thiệu**
-  **ATKD Inc.** (*Làm một mình nhưng kết quả như một công ty.*) là studio độc lập và hệ sinh thái số do **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** sáng lập tại Tokyo, Nhật Bản — vận hành 3 danh tính với 8 persona.
+  **ATKD Studio** (*Làm một mình nhưng kết quả như một công ty.*) là studio độc lập và hệ sinh thái số do **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** sáng lập tại Tokyo, Nhật Bản — vận hành 3 danh tính với 8 persona.
 
   **🛠️ Hệ thống 3 danh tính · 8 persona**
   - [**Tuấn Nguyễn**](https://tuannguyen.ceo) — 3 persona: `Official` (Khởi nghiệp, Tech × Media, AI workshop), `Vlogs` (Du lịch & đời thường cinematic), `Covers` (Chill & live session)
@@ -31,7 +31,7 @@
   <br />
 
   **🚀 概要**
-  **ATKD Inc.**（*ひとりで、会社ひとつ分。*）は、**Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** が東京を拠点に展開する独立スタジオおよびデジタルエコシステムです（3つのアイデンティティ・全8ペルソナ）。
+  **ATKD Studio**（*ひとりで、会社ひとつ分。*）は、**Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** が東京を拠点に展開する独立スタジオおよびデジタルエコシステムです（3つのアイデンティティ・全8ペルソナ）。
 
   **🛠️ 3つのアイデンティティ・8つのペルソナ**
   - [**Tuấn Nguyễn**](https://tuannguyen.ceo) — 3ペルソナ：`Official`（起業・テック×メディア・AIワークショップ）、`Vlogs`（旅・日常シネマティック）、`Covers`（チル・ライブセッション）
@@ -47,7 +47,7 @@
 
 ### 🚀 About
 
-**ATKD Inc.** is the independent studio and digital ecosystem founded by **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** in Tokyo, Japan — structured around **3 identities and 8 personas**.
+**ATKD Studio** is the independent studio and digital ecosystem founded by **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** in Tokyo, Japan — structured around **3 identities and 8 personas**.
 
 ---
 
@@ -118,5 +118,5 @@
 ---
 
 <p align="center">
-  ⭐️ Thanks for visiting ATKD Inc.!
+  ⭐️ Thanks for visiting ATKD Studio!
 </p>
