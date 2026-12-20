@@ -14,12 +14,12 @@
   <br />
 
   **🚀 Giới thiệu**
-  **ATKD Studio** (*Làm một mình nhưng kết quả như một công ty.*) là studio độc lập và hệ sinh thái số do **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** sáng lập tại Tokyo, Nhật Bản — vận hành 3 danh tính với 8 persona.
+  **ATKD Studio** (*Làm một mình nhưng kết quả như một công ty.*) là studio độc lập và hệ sinh thái số do **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** sáng lập tại Tokyo, Nhật Bản — vận hành theo **3 danh tính sáng tạo**.
 
-  **🛠️ Hệ thống 3 danh tính · 8 persona**
-  - [**Tuấn Nguyễn**](https://tuannguyen.ceo) — 3 persona: `Official` (Khởi nghiệp, Tech × Media, AI workshop), `Vlogs` (Du lịch & đời thường cinematic), `Covers` (Chill & live session)
-  - [**Thần Long**](https://thanlong.vn) — 1 persona: `Stories` (Tiên hiệp, worldbuilding & web novel)
-  - [**ATKD**](https://atkd.world) — 4 persona: `Coding` (Web/mobile, AI agents & automation), `Design` (UI kits, brand & design system), `Gaming` (Game indie & gameplay), `Mixing` (EDM, ambient & sound design)
+  **🛠️ Hệ thống 3 danh tính sáng tạo**
+  - [**Tuấn Nguyễn**](https://tuannguyen.ceo) — `Official` (Khởi nghiệp, Tech × Media, tài chính cá nhân & AI workshop), `Vlogs` (Du lịch, đời sống tại Nhật & cinematic storytelling), `Covers` (Acoustic chill, lo-fi vocal & live session)
+  - [**Thần Long**](https://thanlong.vn) — `Stories` (Tiên hiệp, worldbuilding & web novel nguyên tác), `Comics` (Chuyển thể manga & webtoon), `Films` (Phim ngắn AI, anime & story trailer)
+  - [**ATKD**](https://atkd.world) — `Coding` (Web/mobile, AI agents, automation & mã nguồn mở), `Design` (Nhận diện thương hiệu, UI kits, motion & design system), `Gaming` (Game indie, gameplay & thử nghiệm tương tác), `Mixing` (EDM, ambient set, remix & sound design)
 
   **🌐 Hệ sinh thái**
   - 👤 **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** — Sáng lập, kỹ thuật & devlog
@@ -31,12 +31,12 @@
   <br />
 
   **🚀 概要**
-  **ATKD Studio**（*ひとりで、会社ひとつ分。*）は、**Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** が東京を拠点に展開する独立スタジオおよびデジタルエコシステムです（3つのアイデンティティ・全8ペルソナ）。
+  **ATKD Studio**（*ひとりで、会社ひとつ分。*）は、**Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** が東京を拠点に展開する独立スタジオおよびデジタルエコシステムです（**3つのクリエイティブ・アイデンティティ**）。
 
-  **🛠️ 3つのアイデンティティ・8つのペルソナ**
-  - [**Tuấn Nguyễn**](https://tuannguyen.ceo) — 3ペルソナ：`Official`（起業・テック×メディア・AIワークショップ）、`Vlogs`（旅・日常シネマティック）、`Covers`（チル・ライブセッション）
-  - [**Thần Long**](https://thanlong.vn) — 1ペルソナ：`Stories`（仙侠・世界観・Web小説IP）
-  - [**ATKD**](https://atkd.world) — 4ペルソナ：`Coding`（Web/モバイル・AIエージェント・自動化）、`Design`（ブランド・UIキット・デザインシステム）、`Gaming`（インディーゲーム・実況）、`Mixing`（EDM・アンビエント・サウンドデザイン）
+  **🛠️ 3つのクリエイティブ・アイデンティティ**
+  - [**Tuấn Nguyễn**](https://tuannguyen.ceo) — `Official`（起業・テック×メディア・ファイナンス・AIワークショップ）、`Vlogs`（旅・日本での日常・シネマティック映像）、`Covers`（チルアコースティック・ローファイカバー・ライブセッション）
+  - [**Thần Long**](https://thanlong.vn) — `Stories`（仙侠Web小説・世界観構築・オリジナルIP）、`Comics`（マンガ・Webtoonコミカライズ）、`Films`（AI短編映像・アニメ表現・ストーリートレーラー）
+  - [**ATKD**](https://atkd.world) — `Coding`（Web/モバイル・AIエージェント・自動化・OSS）、`Design`（ブランド・UIキット・モーション・デザインシステム）、`Gaming`（インディーゲーム・実況・実験作）、`Mixing`（EDM・アンビエント・リミックス・サウンドデザイン）
 
   **🌐 エコシステム**
   - 👤 **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** — ファウンダー・開発・開発ログ
@@ -47,7 +47,7 @@
 
 ### 🚀 About
 
-**ATKD Studio** is the independent studio and digital ecosystem founded by **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** in Tokyo, Japan — structured around **3 identities and 8 personas**.
+**ATKD Studio** is the independent studio and digital ecosystem founded by **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** in Tokyo, Japan — built around **3 creative identities**.
 
 ---
 
@@ -57,7 +57,7 @@
   <thead>
     <tr>
       <th align="left">Identity</th>
-      <th align="left">Persona</th>
+      <th align="left">Track</th>
       <th align="left">Focus</th>
     </tr>
   </thead>
@@ -65,20 +65,28 @@
     <tr>
       <td rowspan="3"><a href="https://tuannguyen.ceo"><b>Tuấn Nguyễn</b></a></td>
       <td>💼 <b>Official</b></td>
-      <td>Tech × Media, startups, personal finance &amp; AI workshops</td>
+      <td>Tech × Media insights, startups, personal finance &amp; AI workshops</td>
     </tr>
     <tr>
       <td>🎬 <b>Vlogs</b></td>
-      <td>Travel, everyday life &amp; cinematic storytelling</td>
+      <td>Travel, everyday life in Japan &amp; cinematic storytelling</td>
     </tr>
     <tr>
       <td>🎤 <b>Covers</b></td>
-      <td>Chill, lo-fi music covers &amp; live sessions</td>
+      <td>Chill acoustic, lo-fi vocal covers &amp; live sessions</td>
     </tr>
     <tr>
-      <td><a href="https://thanlong.vn"><b>Thần Long</b></a></td>
+      <td rowspan="3"><a href="https://thanlong.vn"><b>Thần Long</b></a></td>
       <td>🐉 <b>Stories</b></td>
-      <td>Worldbuilding, xianxia web novels &amp; fantasy IP</td>
+      <td>Original xianxia web novels, lore &amp; fantasy worldbuilding</td>
+    </tr>
+    <tr>
+      <td>🖌️ <b>Comics</b></td>
+      <td>Manga &amp; webtoon adaptations of original story worlds</td>
+    </tr>
+    <tr>
+      <td>🎞️ <b>Films</b></td>
+      <td>AI-powered short films, anime visuals &amp; story trailers</td>
     </tr>
     <tr>
       <td rowspan="4"><a href="https://atkd.world"><b>ATKD</b></a></td>
@@ -87,15 +95,15 @@
     </tr>
     <tr>
       <td>🎨 <b>Design</b></td>
-      <td>Brand identity, UI kits &amp; design systems</td>
+      <td>Brand identity, UI kits, motion &amp; design systems</td>
     </tr>
     <tr>
       <td>🎮 <b>Gaming</b></td>
-      <td>Indie games, gameplay &amp; interactive experiments</td>
+      <td>Indie games, gameplay showcases &amp; interactive experiments</td>
     </tr>
     <tr>
       <td>🎧 <b>Mixing</b></td>
-      <td>EDM, ambient, remixes &amp; sound design</td>
+      <td>EDM, ambient sets, remixes &amp; original sound design</td>
     </tr>
   </tbody>
 </table>
