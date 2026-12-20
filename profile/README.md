@@ -23,7 +23,7 @@
 
   **🌐 Hệ sinh thái**
   - 👤 **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** — Sáng lập, kỹ thuật & devlog
-  - 🎨 **Figma ([@atkdinc](https://www.figma.com/@atkdinc))** — Tài nguyên UI kits & design system công khai
+  - 🎨 **Figma ([@atkdstudio](https://www.figma.com/@atkdstudio))** — Tài nguyên UI kits & design system công khai
 </details>
 
 <details>
@@ -40,7 +40,7 @@
 
   **🌐 エコシステム**
   - 👤 **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** — ファウンダー・開発・開発ログ
-  - 🎨 **Figma ([@atkdinc](https://www.figma.com/@atkdinc))** — 公開UIキット＆デザインリソース
+  - 🎨 **Figma ([@atkdstudio](https://www.figma.com/@atkdstudio))** — 公開UIキット＆デザインリソース
 </details>
 
 ---
@@ -105,14 +105,14 @@
 ### 🌐 Ecosystem
 
 - 👤 **Tuấn Nguyễn ([@atkd1890](https://github.com/atkd1890))** — Founder, engineering & devlogs
-- 🎨 **Figma ([@atkdinc](https://www.figma.com/@atkdinc))** — Public UI kits & design resources
+- 🎨 **Figma ([@atkdstudio](https://www.figma.com/@atkdstudio))** — Public UI kits & design resources
 
 ---
 
 ### 📫 Contact
 
 <p align="center">
-  <a href="https://www.figma.com/@atkdinc"><img alt="Figma @atkdinc" src="https://img.shields.io/badge/Figma-%40atkdinc-4f4e5a?style=flat-square&labelColor=2a282d&logo=figma&logoColor=white" /></a>
+  <a href="https://www.figma.com/@atkdstudio"><img alt="Figma @atkdstudio" src="https://img.shields.io/badge/Figma-%40atkdstudio-4f4e5a?style=flat-square&labelColor=2a282d&logo=figma&logoColor=white" /></a>
 </p>
 
 ---
